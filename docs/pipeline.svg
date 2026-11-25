@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 627" width="1200" height="627" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>What runs on every change</title>
+<rect width="1200" height="627" fill="#ffffff"/>
+<text x="60" y="68" font-size="40" font-weight="700" fill="#191919">What runs on every change</text>
+<text x="60" y="108" font-size="22" fill="#666666">Pull request, push or manual run. Any failing job turns the run red.</text>
+<rect x="60" y="150" width="380" height="84" fill="#f6f6f6" stroke="#e7e7e7"/><rect x="60" y="150" width="6" height="84" fill="#257de0"/>
+<text x="86" y="188" font-size="24" font-weight="600" fill="#191919">Unit tests</text><text x="86" y="214" font-size="19" fill="#666666">Run on the GitHub runner</text>
+<rect x="60" y="254" width="380" height="84" fill="#f6f6f6" stroke="#e7e7e7"/><rect x="60" y="254" width="6" height="84" fill="#257de0"/>
+<text x="86" y="292" font-size="24" font-weight="600" fill="#191919">Secrets scan</text><text x="86" y="318" font-size="19" fill="#666666">Gitleaks over the full git history</text>
+<rect x="60" y="358" width="380" height="84" fill="#f6f6f6" stroke="#e7e7e7"/><rect x="60" y="358" width="6" height="84" fill="#257de0"/>
+<text x="86" y="396" font-size="24" font-weight="600" fill="#191919">Static analysis</text><text x="86" y="422" font-size="19" fill="#666666">Semgrep</text>
+<rect x="60" y="462" width="380" height="84" fill="#f6f6f6" stroke="#e7e7e7"/><rect x="60" y="462" width="6" height="84" fill="#257de0"/>
+<text x="86" y="500" font-size="24" font-weight="600" fill="#191919">Dockerfile scan</text><text x="86" y="526" font-size="19" fill="#666666">Checkov</text>
+<rect x="500" y="150" width="640" height="396" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="524" y="186" font-size="24" font-weight="600" fill="#191919">Vulnerability scan with Trivy</text>
+<rect x="524" y="204" width="592" height="46" fill="#f6f6f6" stroke="#e7e7e7"/>
+<text x="542" y="234" font-size="18" font-weight="700" fill="#666666">1</text><text x="572" y="234" font-size="20" fill="#191919">Scan source, dependencies and config</text>
+<rect x="524" y="258" width="592" height="46" fill="#f6f6f6" stroke="#e7e7e7"/>
+<text x="542" y="288" font-size="18" font-weight="700" fill="#666666">2</text><text x="572" y="288" font-size="20" fill="#191919">Build the image</text>
+<rect x="524" y="312" width="592" height="46" fill="#f6f6f6" stroke="#e7e7e7"/>
+<text x="542" y="342" font-size="18" font-weight="700" fill="#666666">3</text><text x="572" y="342" font-size="20" fill="#191919">Smoke test: start it, call /health, check uid 10001</text>
+<rect x="524" y="366" width="592" height="46" fill="#f6f6f6" stroke="#e7e7e7"/>
+<text x="542" y="396" font-size="18" font-weight="700" fill="#666666">4</text><text x="572" y="396" font-size="20" fill="#191919">Write the full image report and SBOM</text>
+<rect x="524" y="420" width="592" height="46" fill="#fdf1f1" stroke="#dc3c3d"/><rect x="524" y="420" width="6" height="46" fill="#dc3c3d"/>
+<text x="542" y="450" font-size="18" font-weight="700" fill="#666666">5</text><text x="572" y="450" font-size="20" font-weight="600" fill="#191919">Gate 1: fail on any CRITICAL</text><text x="1100" y="450" font-size="16" text-anchor="end" fill="#666666">run fails here</text>
+<rect x="524" y="474" width="592" height="46" fill="#fdf1f1" stroke="#dc3c3d"/><rect x="524" y="474" width="6" height="46" fill="#dc3c3d"/>
+<text x="542" y="504" font-size="18" font-weight="700" fill="#666666">6</text><text x="572" y="504" font-size="20" font-weight="600" fill="#191919">Gate 2: fail on any HIGH that has a fix</text><text x="1100" y="504" font-size="16" text-anchor="end" fill="#666666">run fails here</text>
+<text x="60" y="592" font-size="18" fill="#666666">Personal lab on my own account, for a fictional team. Logs for every claim are in the evidence folder.</text>
+<text x="1140" y="592" font-size="18" text-anchor="end" fill="#666666">github.com/antidotwale</text>
+</svg>

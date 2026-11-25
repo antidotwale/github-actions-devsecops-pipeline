@@ -10,6 +10,8 @@ A small fintech startup ships one Flask API. The team wants every pull request c
 
 ## What the pipeline does
 
+![Pipeline overview](docs/pipeline.svg)
+
 Five jobs run in parallel on every pull request and every push to main. Any red job blocks the merge.
 
 | Job | Tool | What it checks |
